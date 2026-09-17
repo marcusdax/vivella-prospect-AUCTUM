@@ -185,8 +185,15 @@ Migrate all components and set up a full-stack development environment for Vivel
 - [ ] Database migrations applied
 - [ ] Frontend loads and connects to backend
 - [ ] Backend responds to API requests
-- [ ] Python AI modules importable
+- [ ] Python AI modules importable (Python import) and FastAPI endpoints respond
 - [ ] End-to-end tests pass
 - [ ] Health checks pass
 - [ ] No TypeScript compilation errors
 - [ ] No dependency conflicts
+
+## Port Configuration
+
+**PostgreSQL:** Port 5432 (default Docker mapping)
+**NestJS Backend:** Port 3000 (API server)
+**Python AI Services:** Port 8000 (FastAPI endpoints)
+**Expo Frontend:** Port 8081 (Expo dev server)
